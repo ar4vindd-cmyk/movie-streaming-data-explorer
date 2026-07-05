@@ -1,0 +1,16 @@
+MOVIE & STREAMING DATA EXPLORER — FINDINGS
+================================================
+Data source used: Included 5,000-row fallback dataset
+Rows after cleaning: 5,000
+
+Key conclusions:
+1. Highest-rated genre: Crime (average rating 6.53).
+2. Budget and revenue have a Pearson correlation of 0.56.
+3. Highest-rated decade: 1960s (average rating 6.23).
+4. Factor most strongly related to revenue: budget_clean (correlation 0.56).
+
+Important limitations:
+- Correlation does not prove causation.
+- Older and lower-profile movies may have fewer votes.
+- Missing budget/revenue values can bias financial analysis.
+- Raw dollar values are not adjusted for inflation.
